@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Помощник — всё в одном</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        body { background: #0a0a1a; color: #fff; line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        .hero { text-align: center; padding: 100px 0 60px; background: linear-gradient(135deg, #0a0a1a 0%, #1a1a3a 100%); }
+        .hero h1 { font-size: 48px; margin-bottom: 20px; background: linear-gradient(90deg, #00d4ff, #7b2ff7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 20px; color: #aaa; margin-bottom: 30px; }
+        .btn { display: inline-block; padding: 15px 40px; background: linear-gradient(90deg, #00d4ff, #7b2ff7); color: #fff; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 18px; transition: transform 0.2s; }
+        .btn:hover { transform: scale(1.05); }
+        .section { padding: 60px 0; }
+        .section h2 { text-align: center; font-size: 36px; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { background: #1a1a3a; padding: 30px; border-radius: 20px; text-align: center; border: 1px solid #2a2a5a; transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); }
+        .card .icon { font-size: 40px; margin-bottom: 15px; }
+        .card h3 { font-size: 20px; margin-bottom: 10px; color: #00d4ff; }
+        .card p { color: #aaa; font-size: 16px; }
+        .pricing { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .plan { background: #1a1a3a; padding: 40px 30px; border-radius: 20px; width: 300px; text-align: center; border: 1px solid #2a2a5a; }
+        .plan.popular { border: 2px solid #00d4ff; box-shadow: 0 0 20px rgba(0, 212, 255, 0.3); }
+        .plan h3 { font-size: 24px; margin-bottom: 15px; }
+        .plan .price { font-size: 42px; font-weight: bold; color: #00d4ff; margin-bottom: 5px; }
+        .plan .period { color: #aaa; margin-bottom: 25px; }
+        .plan ul { list-style: none; text-align: left; margin-bottom: 30px; }
+        .plan ul li { padding: 8px 0; border-bottom: 1px solid #2a2a5a; }
+        .plan ul li::before { content: "✓ "; color: #00d4ff; }
+        footer { text-align: center; padding: 40px 0; color: #666; font-size: 14px; border-top: 1px solid #2a2a5a; }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <h1>AI Помощник</h1>
+            <p>Твой умный ассистент для учёбы, бизнеса и творчества</p>
+            <p style="font-size: 16px; color: #666; margin-bottom: 40px;">Генерация текстов, картинок, ответы на вопросы — всё в одном месте.</p>
+            <a href="#" class="btn">Попробовать бесплатно</a>
+        </div>
+    </section>
+
+    <section class="section" style="background: #0d0d25;">
+        <div class="container">
+            <h2>Что умеет</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="icon">📚</div>
+                    <h3>Помощник для учёбы</h3>
+                    <p>Объяснит сложные темы, поможет с домашним заданием.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">💼</div>
+                    <h3>Помощник для бизнеса</h3>
+                    <p>Идеи, тексты, планы и стратегии для твоего дела.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🎨</div>
+                    <h3>Генератор картинок</h3>
+                    <p>Создай изображение по описанию за секунды.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">✍️</div>
+                    <h3>Генератор текстов</h3>
+                    <p>Статьи, посты, сценарии — любые тексты на любой вкус.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🤖</div>
+                    <h3>Чат-бот</h3>
+                    <p>Ответит на вопросы и поддержит беседу.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">📰</div>
+                    <h3>Агрегатор</h3>
+                    <p>Собирает новости и информацию из открытых источников.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Тарифы</h2>
+            <div class="pricing">
+                <div class="plan">
+                    <h3>Бесплатно</h3>
+                    <div class="price">0 ₽</div>
+                    <div class="period">навсегда</div>
+                    <ul>
+                        <li>5 запросов в день</li>
+                        <li>Базовые функции</li>
+                        <li>Доступ к чат-боту</li>
+                    </ul>
+                    <a href="#" class="btn" style="font-size: 16px; padding: 12px 30px;">Начать</a>
+                </div>
+                <div class="plan popular">
+                    <h3>Подписка</h3>
+                    <div class="price">349 ₽</div>
+                    <div class="period">в месяц</div>
+                    <ul>
+                        <li>Безлимитные запросы</li>
+                        <li>Все функции</li>
+                        <li>Генерация картинок</li>
+                        <li>Приоритетная поддержка</li>
+                    </ul>
+                    <a href="#" class="btn" style="font-size: 16px; padding: 12px 30px;">Оформить</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 AI Помощник. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
